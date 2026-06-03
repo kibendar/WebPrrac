@@ -12,3 +12,6 @@ java src/Main.java
 Result:
 false
 ```
+
+Also, I solved to "Introduction Sequence", "Ramping up" and "Moving work around" on this site:
+[Learn Git Branching](https://learngitbranching.js.org/)
